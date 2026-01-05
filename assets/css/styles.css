@@ -1,0 +1,40 @@
+body{
+    display: inline;
+    background-color: azure;
+}
+
+#nav{
+    float: left;
+    width: 10vw;    height: 100vh;
+    background-color: blue;
+}
+
+#header{
+    float: inline-end;
+    width: 90%;
+    height: 10vh;
+    background-color: yellow;
+}
+
+#principal{
+    float: inline-start;
+    height: 90vh;
+    width: 90vw;
+}
+
+#ad{
+    height: 90vh;
+    width: 10vw;
+    background-color: purple;
+    float: right;
+}
+#content{
+    height: 80vh;
+    width: 80vw;
+    background-color: green;
+}
+footer{
+    height: 10vh;
+    width: 80vw;
+    background-color: pink;
+}
